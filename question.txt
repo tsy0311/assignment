@@ -1,0 +1,4 @@
+1:A:What is the main ingredient in Nasi Lemak?:Coconut rice:Plain rice:Basmati rice:Jasmine rice
+2:A:Which state in Malaysia is famous for Penang Char Kway Teow?:Penang:Selangor:Johor:Perak
+3:B:What is this traditional Malaysian dessert called?:Kuih Lapis:Kuih Seri Muka:Kuih Talam:Kuih Angku
+4:B:This is a popular Malaysian street food. What is it called?:Satay:Rendang:Laksa:Curry Mee
